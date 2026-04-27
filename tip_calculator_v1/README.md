@@ -1,16 +1,15 @@
-# React + Vite
+# Tip Calculator v1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is related to a tip calculator for a hotel service, where the hotel authority can calculate the total bill amount including the tip amount (based on the tip percentage selected by the custom),
 
-Currently, two official plugins are available:
+## Feature of this app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- This app has 3 main inputs, one for the bill amount, different buttons on clicking of any of them a tip percentage will be set, a customer can set custom tip percentage as well, and one input for the number of customers, between of whom, the amount of the total bill and also the amount of tip will be divided.
+- After inserting the details, a user will click the "Calculate Tip" button to calculate the tip, its distribution, the total bill amount, and also its distribution.
+- After all of the above calculations, a user can press the "Reset" button to reset the tip calculator again.
 
-## React Compiler
+## Important points
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- The "Calculations.jsx" file has a form like content, where all the calculations will be performed, and
+- In the "Results.jsx" file, all those calculation results will be displayed,
+- The topic "Lifting State Up" has been followed here, to lift all the calculation results to the "App.jsx" file which is the parent component of all components, and then passes to the sibling component i.e. the "Results.jsx" file. 
